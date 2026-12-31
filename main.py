@@ -1718,7 +1718,7 @@ class AutoPinger(threading.Thread):
         self.target_url = (
             os.environ.get('RENDER_EXTERNAL_URL') or
             os.environ.get('APP_URL') or
-            'https://alphea2hub.onrender.com'
+            'https://alpheas2hub.onrender.com'
         )
         self.last_ping_status = "Pending first ping"
         self.last_ping_time = "--:--:--"
